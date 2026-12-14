@@ -1,0 +1,40 @@
+# Muse_Tools
+
+Prompts for Muse, Meta's AI agent. Each prompt is a copy-and-paste
+recipe for a task, such as adding a connector Muse does not ship with.
+
+## Prompts
+
+| Prompt | What it does | Access |
+|---|---|---|
+| [Plaud connector](prompts/connectors/plaud.md) | Connects Plaud recordings, transcripts, and summaries | Read-only |
+
+## How to use
+
+1. Open the prompt file.
+2. Read the "Before you start" section.
+3. Copy the text inside the `Prompt` block into Muse.
+
+## Safety
+
+- No prompt in this repo contains passwords, tokens, API keys, or client secrets.
+- Connectors are set to the smallest set of tools that does the job.
+  Read-only is the default.
+- Endpoints point only to the vendor's official, documented servers.
+  Check the linked vendor docs before you run a prompt.
+- Review what a prompt asks Muse to do before you run it.
+
+## Disclaimer
+
+Independent project. Not affiliated with or endorsed by Meta, Plaud, or any
+other vendor named here. Product names belong to their owners. Use at your
+own risk.
+
+## Contributing
+
+Use [prompts/TEMPLATE.md](prompts/TEMPLATE.md) for new prompts.
+Open an issue for bugs or broken endpoints.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
